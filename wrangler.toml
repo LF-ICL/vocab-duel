@@ -1,0 +1,14 @@
+name = "vocab-duel"
+main = "src/index.js"
+compatibility_date = "2025-03-01"
+
+[assets]
+directory = "./public"
+
+[[durable_objects.bindings]]
+name = "ROOM"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
